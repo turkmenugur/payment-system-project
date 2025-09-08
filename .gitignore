@@ -1,0 +1,16 @@
+# IDE'ye özgü yapılandırma dosyaları
+.idea/
+*.iml
+*.iws
+
+# Maven derleme çıktıları
+target/
+
+# Log dosyaları
+*.log
+
+# Versiyon kontrolüne eklenmemesi gereken hassas yapılandırma dosyaları
+**/application.yml
+
+# Maven Wrapper Jar dosyası
+.mvn/wrapper/maven-wrapper.jar
